@@ -1,0 +1,44 @@
+{
+  "2019": {
+    "file": "FY2019_036_Contracts_Full_20261006.zip",
+    "sha256": "42e664281a95db82c340a59963d0b0db369584e82a466bc8c536a486b697bf54",
+    "downloaded_at": "2026-11-02T00:45:47+00:00",
+    "published_contract_total": 28800967130.23
+  },
+  "2020": {
+    "file": "FY2020_036_Contracts_Full_20261006.zip",
+    "sha256": "2c88520283920b6977f2676376f5b78a0538099735d89ce57bce0359f52afa0b",
+    "downloaded_at": "2026-11-02T00:45:51+00:00",
+    "published_contract_total": 39506437115.29
+  },
+  "2021": {
+    "file": "FY2021_036_Contracts_Full_20261006.zip",
+    "sha256": "cd15bd5c0ac819915b061a850a06d4034636e598fe65fff5b9f071f509e7a403",
+    "downloaded_at": "2026-11-02T00:45:54+00:00",
+    "published_contract_total": 47673340796.58
+  },
+  "2022": {
+    "file": "FY2022_036_Contracts_Full_20261006.zip",
+    "sha256": "aae95365bf7b981a023ec6c5fcdc504bb88bc88979fefe37fc4b159495d15eee",
+    "downloaded_at": "2026-11-02T00:45:59+00:00",
+    "published_contract_total": 56368610283.04
+  },
+  "2023": {
+    "file": "FY2023_036_Contracts_Full_20261006.zip",
+    "sha256": "78bc10bfa706a786f25c9ae7c8b44e4cf33243cb099b6d1fd9f2f836f6f40f61",
+    "downloaded_at": "2026-11-02T00:46:03+00:00",
+    "published_contract_total": 61679918810.62
+  },
+  "2024": {
+    "file": "FY2024_036_Contracts_Full_20261006.zip",
+    "sha256": "1ac5955e0dc68baed7d07cf7a936376314531ff8b89d7da6a75b018d5e599ebd",
+    "downloaded_at": "2026-11-02T00:47:30+00:00",
+    "published_contract_total": 66876256557.12
+  },
+  "2025": {
+    "file": "FY2025_036_Contracts_Full_20261006.zip",
+    "sha256": "43fa0d3b1bf9f8bd723f94efe3f4a1b648c49cc598ef68868f71b646e3c0928d",
+    "downloaded_at": "2026-11-02T00:51:35+00:00",
+    "published_contract_total": 78324434037.12
+  }
+}

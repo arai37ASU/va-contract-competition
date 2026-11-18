@@ -1,0 +1,72 @@
+{
+  "2019": {
+    "raw_rows": 133995,
+    "vehicle_rows_removed": 15435,
+    "vehicle_dollars_removed": 10143037.55,
+    "transactions_kept": 118560,
+    "obligations_kept": 28800967130.23,
+    "negative_transactions": 20756,
+    "zero_offer_values_blanked": 226,
+    "competition_not_reported": 0
+  },
+  "2020": {
+    "raw_rows": 133069,
+    "vehicle_rows_removed": 16838,
+    "vehicle_dollars_removed": 31331584.54,
+    "transactions_kept": 116231,
+    "obligations_kept": 39506437115.29,
+    "negative_transactions": 21957,
+    "zero_offer_values_blanked": 29,
+    "competition_not_reported": 0
+  },
+  "2021": {
+    "raw_rows": 128337,
+    "vehicle_rows_removed": 16490,
+    "vehicle_dollars_removed": 13172938.44,
+    "transactions_kept": 111847,
+    "obligations_kept": 47672740796.58,
+    "negative_transactions": 19295,
+    "zero_offer_values_blanked": 0,
+    "competition_not_reported": 1
+  },
+  "2022": {
+    "raw_rows": 129982,
+    "vehicle_rows_removed": 18726,
+    "vehicle_dollars_removed": 23941974.86,
+    "transactions_kept": 111256,
+    "obligations_kept": 56368713261.81,
+    "negative_transactions": 16271,
+    "zero_offer_values_blanked": 0,
+    "competition_not_reported": 0
+  },
+  "2023": {
+    "raw_rows": 125202,
+    "vehicle_rows_removed": 15323,
+    "vehicle_dollars_removed": 20522113.57,
+    "transactions_kept": 109879,
+    "obligations_kept": 61678916988.69,
+    "negative_transactions": 17039,
+    "zero_offer_values_blanked": 1,
+    "competition_not_reported": 0
+  },
+  "2024": {
+    "raw_rows": 126227,
+    "vehicle_rows_removed": 14320,
+    "vehicle_dollars_removed": 27488404.31,
+    "transactions_kept": 111907,
+    "obligations_kept": 66876378608.62,
+    "negative_transactions": 20104,
+    "zero_offer_values_blanked": 1,
+    "competition_not_reported": 0
+  },
+  "2025": {
+    "raw_rows": 122828,
+    "vehicle_rows_removed": 15099,
+    "vehicle_dollars_removed": 13234329.77,
+    "transactions_kept": 107729,
+    "obligations_kept": 78315377015.18,
+    "negative_transactions": 20089,
+    "zero_offer_values_blanked": 1,
+    "competition_not_reported": 0
+  }
+}

@@ -1,0 +1,16 @@
+[project]
+name = "va-contract-competition"
+version = "0.1.0"
+description = "How much competition sits behind VA's contract awards, using public USAspending data."
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+
+[tool.ruff]
+line-length = 120
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["B905", "E501"]
