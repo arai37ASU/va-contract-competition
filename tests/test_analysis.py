@@ -80,6 +80,6 @@ def test_funnel_limits_narrow_as_offices_get_larger():
     large = simulated_awards(offices=2, per_office=2000)
     small = simulated_awards(offices=2, per_office=100)
     assert (
-        analysis.office_comparison(large)["upper_95%"].iloc[0]
-        < analysis.office_comparison(small)["upper_95%"].iloc[0]
+        analysis.office_comparison(large)["upper_95"].iloc[0]
+        < analysis.office_comparison(small)["upper_95"].iloc[0]
     )

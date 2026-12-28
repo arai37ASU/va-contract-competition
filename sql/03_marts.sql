@@ -1,11 +1,12 @@
--- Tables exported for Tableau.
+-- Tables exported for Tableau. Flags are exported as 1 or 0 rather than true or
+-- false, so they type reliably from CSV and a rate is simply their average.
 
 -- The competition population with only the columns the workbook uses.
 CREATE OR REPLACE TABLE mart_competed_awards AS
 SELECT
     award_key,
     piid,
-    base_date,
+    CAST(base_date AS DATE) AS base_date,
     base_fiscal_year,
     office_code,
     office_name,
@@ -16,11 +17,11 @@ SELECT
     set_aside_group,
     size_band,
     offers,
-    is_one_offer,
+    is_one_offer::INTEGER AS one_offer,
     initial_value,
     latest_value,
     value_change,
-    was_terminated
+    was_terminated::INTEGER AS terminated
 FROM competed_awards;
 
 -- How spending splits across competition routes, the context for the rate itself.
@@ -29,7 +30,7 @@ SELECT
     fiscal_year,
     competition_class,
     vehicle_group,
-    is_top_parent,
+    is_top_parent::INTEGER AS top_four_recipient,
     SUM(obligation) AS obligation,
     COUNT(*) FILTER (WHERE is_base_action) AS new_awards
 FROM transactions_scoped
@@ -39,10 +40,10 @@ GROUP BY ALL;
 -- the largest vehicles.
 CREATE OR REPLACE TABLE mart_daily_obligations AS
 SELECT
-    action_date,
+    CAST(action_date AS DATE) AS action_date,
     fiscal_year,
     parent_group,
-    is_top_parent,
+    is_top_parent::INTEGER AS top_four_recipient,
     vehicle_group,
     competition_class,
     SUM(obligation) AS obligation,

@@ -14,7 +14,8 @@ import statsmodels.formula.api as smf
 MIN_AWARDS_FOR_PRODUCT_GROUP = 100
 SET_ASIDE_GROUPS = ["No set-aside", "SDVOSB", "Veteran-owned", "Small business"]
 GROWTH_THRESHOLD = 0.10
-FUNNEL_Z = {"95%": 1.96, "99.8%": 3.09}
+# Column suffix -> z value. Kept in the mart so the limits Tableau draws can be checked.
+FUNNEL_Z = {"95": 1.96, "998": 3.09}
 
 
 @dataclass(frozen=True)
