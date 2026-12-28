@@ -1,4 +1,4 @@
-# Findings so far
+# Findings
 
 Scope: VA prime contract transactions, FY2019 to FY2025, 6 October 2026 archive snapshot. Everything here can be reproduced from [the notebook](../notebooks/01_exploration.ipynb). These describe the data. None of them measure savings or waste.
 
@@ -37,7 +37,7 @@ Across 63,393 awards the rate is 36.1%, ranging from 34% to 38% by year. This is
 
 After adjusting for product group, size and year, the rates are 56.1% and 21.9% (odds ratio 0.21, 95% interval 0.15 to 0.29, errors clustered by office). SDVOSB is lower in 42 of 43 product codes used both ways.
 
-**Read this carefully.** As I understand VA's rule, it sets aside work when it expects at least two eligible veteran firms. If so, unrestricted awards may be thin markets before anyone bids. The source for that rule still needs confirming. The data cannot separate the two explanations.
+**Read this carefully.** By law ([38 U.S.C. 8127(d)](https://www.law.cornell.edu/uscode/text/38/8127)), VA sets work aside when it reasonably expects offers from at least two eligible veteran-owned firms at a fair price. So unrestricted awards may be thin markets before anyone bids. The data cannot separate the two explanations.
 
 ## 5. One-offer awards did not grow more
 
@@ -54,15 +54,14 @@ On finished awards, one-offer awards were no more likely to grow by over 10% (od
 | Network Contract Office 2 | 3,796 | 19.6% | 34.4% | 0.57 |
 | Network Contract Office 10 | 4,564 | 23.8% | 44.6% | 0.53 |
 
-Office 8 stayed between 53% and 59% in all seven years. Office 10 fell from 35% to 11% while leaving 61% of its awards unrestricted, the highest share of these four. That is the most interesting lead to explain. The National CMOP pharmacy office has a very different pattern, so it should not be a benchmark.
+Office 8 stayed between 53% and 59% in all seven years. Office 10 fell from 35% to 11% while leaving 61% of its awards unrestricted, the highest share of these four. Most of the fall is in medical supplies, where the rate went from 33.7% in FY2022 to 5.1% in FY2025 and 94% of FY2025 awards show exactly two or three offers. That could be a new buying process or a new way of counting offers. The National CMOP pharmacy office has a very different pattern, so it should not be a benchmark.
 
 ## 7. Timing
 
-Without the four largest recipients, 6.7% to 16.5% of each year's dollars landed in the final 8 days, against an even pace of 2.2%. With them, the figure swings from 6.7% to 37.0%, driven by very large orders, so a year-end story has to separate the two. Year-end awards do not draw fewer offers: September has the lowest one-offer rate of any month, at 34.0%. October is highest at 43.0%, and I don't yet know why.
+Without the four largest recipients, 6.7% to 16.5% of each year's dollars landed in the final 8 days, against an even pace of 2.2%. With them, the figure swings from 6.7% to 37.0%, driven by very large orders, so a year-end story has to separate the two. Year-end awards do not draw fewer offers: September has the lowest one-offer rate of any month, at 34.0%. October is highest at 43.0%. More of its awards have no set-aside (52%, against 30% in September). Other months buying the same products with the same set-asides would sit at about 40%, so the mix explains roughly half of October's gap and the rest is open.
 
 ## Open questions
 
 - Confirm how competition codes carry from vehicles to orders.
-- Confirm VA's set-aside rule from a primary source.
-- Find out what changed at Office 10 from FY2023.
-- Explain October's higher rate.
+- Find out what changed at Office 10 from FY2023: the process, or the record keeping.
+- Explain the rest of October's higher rate.

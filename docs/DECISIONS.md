@@ -28,7 +28,7 @@ The archive came out $4M to $31M above published totals, with about 14,000 more 
 
 Negative transactions stay, because deobligations are real and totals would not reconcile without them. Offer counts of zero are blanked, as a placed contract cannot have none.
 
-Parent company names needed hand corrections. Optum sat apart from UnitedHealth, Cerner from Oracle, and Cardinal Health appeared under several spellings. `seeds/parent_overrides.csv` lists them. Grouping Cerner under Oracle applies that acquisition to earlier years too, so it is a view of current ownership.
+Parent company names needed hand corrections. Optum sat apart from UnitedHealth, Cerner from Oracle, and Cardinal Health appeared under several spellings. Building the dashboard turned up one more: Booz Allen Hamilton was listed twice. Joining the two moved the FY2022 top-ten share from 64.1% to 64.6% and changed no totals. `seeds/parent_overrides.csv` lists them. Grouping Cerner under Oracle applies that acquisition to earlier years too, so it is a view of current ownership.
 
 ## Which awards count
 
@@ -45,3 +45,15 @@ An early year-end query compared month and day as text, so October to December c
 ## Why DuckDB
 
 The work is analytical and runs on one machine. DuckDB handles window functions over 800,000 rows with no server, and the SQL stays in plain files. Tableau reads the exported marts, so the published workbook needs no live database.
+
+## Shaping the data for Tableau
+
+Flags are exported as 1 or 0 rather than true or false. Type detection read the text inconsistently, and as numbers a rate is simply an average. Dates are exported as plain dates, because a midnight time would make Tableau treat them as date-times.
+
+The tables stay separate data sources rather than one model, because they have different grains and joining them would duplicate rows. Parameters connect them.
+
+## Building the workbook with code
+
+A Python script writes the Tableau workbook. Changes show up in version control, and the dashboard can be rebuilt when the data changes. The catch is that edits saved in Tableau are lost on the next build.
+
+I had planned a funnel plot for the offices. It is the standard chart for this, but few people read one easily, and you can't see which dot is which office. Ranked bars show the names, and the color comes from the same funnel limits. The limits are calculated in Python for both confidence levels, and the control picks between them.
