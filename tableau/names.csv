@@ -1,0 +1,105 @@
+kind,long,short
+product,ARCHITECT AND ENGINEERING- CONSTRUCTION: ELECTRONIC AND COMMUNICATIONS FACILITIES,Design of communications facilities
+product,ARCHITECT AND ENGINEERING- CONSTRUCTION: HOSPITALS AND INFIRMARIES,Hospital design
+product,ARCHITECT AND ENGINEERING- CONSTRUCTION: OTHER HOSPITAL BUILDINGS,Design of other buildings
+product,"ARCHITECT AND ENGINEERING- GENERAL: LANDSCAPING, INTERIOR LAYOUT, AND DESIGNING",Landscape design
+product,CONSTRUCTION OF HOSPITALS AND INFIRMARIES,Hospital construction
+product,CONSTRUCTION OF MISCELLANEOUS BUILDINGS,Other construction
+product,CONSTRUCTION OF OTHER ADMINISTRATIVE FACILITIES AND SERVICE BUILDINGS,Service buildings
+product,CONSTRUCTION OF OTHER HOSPITAL BUILDINGS,Other hospital buildings
+product,CONSTRUCTION OF OTHER NON-BUILDING FACILITIES,Non-building works
+product,CONSTRUCTION OF UNIMPROVED REAL PROPERTY (LAND),Land development
+product,"DENTAL INSTRUMENTS, EQUIPMENT, AND SUPPLIES",Dental equipment
+product,DRUGS AND BIOLOGICALS,Drugs and biologicals
+product,EDUCATION/TRAINING- GENERAL,Training
+product,"HOSPITAL FURNITURE, EQUIPMENT, UTENSILS, AND SUPPLIES",Hospital furniture
+product,HOUSEKEEPING- CUSTODIAL JANITORIAL,Cleaning services
+product,HOUSEKEEPING- LANDSCAPING/GROUNDSKEEPING,Landscaping
+product,HOUSEKEEPING- TRASH/GARBAGE COLLECTION,Trash collection
+product,"IMAGING EQUIPMENT AND SUPPLIES: MEDICAL, DENTAL, VETERINARY",Medical imaging
+product,"IN VITRO DIAGNOSTIC SUBSTANCES, REAGENTS, TEST KITS AND SETS",Lab test kits
+product,IT AND TELECOM - BUSINESS APPLICATION/APPLICATION DEVELOPMENT SOFTWARE AS A SERVICE,Business software (SaaS)
+product,LABORATORY EQUIPMENT AND SUPPLIES,Laboratory equipment
+product,"LEASE OR RENTAL OF EQUIPMENT- OFFICE MACHINES, TEXT PROCESSING SYSTEMS, AND VISIBLE RECORD EQUIPMENT",Office machine rental
+product,LEASE/RENTAL OF CONFERENCE SPACE AND FACILITIES,Conference space rental
+product,MAINT/REPAIR/REBUILD OF EQUIPMENT- ELECTRICAL AND ELECTRONIC EQUIPMENT COMPONENTS,Electrical repair
+product,"MAINT/REPAIR/REBUILD OF EQUIPMENT- MEDICAL, DENTAL, AND VETERINARY EQUIPMENT AND SUPPLIES",Medical equipment repair
+product,"MAINT/REPAIR/REBUILD OF EQUIPMENT- PLUMBING, HEATING, AND WASTE DISPOSAL EQUIPMENT",Plumbing repair
+product,"MAINT/REPAIR/REBUILD OF EQUIPMENT- REFRIGERATION, AIR CONDITIONING, AND AIR CIRCULATING EQUIPMENT",Cooling repair
+product,MAINTENANCE OF HOSPITALS AND INFIRMARIES,Hospital maintenance
+product,"MEDICAL AND SURGICAL INSTRUMENTS, EQUIPMENT, AND SUPPLIES",Medical supplies
+product,MEMORIALS; CEMETERIAL AND MORTUARY EQUIPMENT AND SUPPLIES,Cemetery supplies
+product,MISCELLANEOUS SPECIAL INDUSTRY MACHINERY,Special machinery
+product,OFFICE SUPPLIES,Office supplies
+product,"OPHTHALMIC INSTRUMENTS, EQUIPMENT, AND SUPPLIES",Eye care equipment
+product,PACKAGING AND PACKING BULK MATERIALS,Packing materials
+product,REPAIR OR ALTERATION OF HOSPITALS AND INFIRMARIES,Hospital alterations
+product,SUPPORT- ADMINISTRATIVE: LIBRARY,Library support
+product,SUPPORT- ADMINISTRATIVE: PAPER SHREDDING,Paper shredding
+product,SUPPORT- ADMINISTRATIVE: TRANSLATION AND INTERPRETING,Translation
+product,SUPPORT- MANAGEMENT: OTHER,Other management support
+product,SUPPORT- PROFESSIONAL: OTHER,Professional support
+product,SUPPORT- PROFESSIONAL: PROGRAM MANAGEMENT/SUPPORT,Program management
+product,TECHNICAL MEDICAL SUPPORT,Technical support
+product,"TRACTORS, WHEELED",Tractors
+company,ACCENTURE PUBLIC LIMITED COMPANY,Accenture
+company,"AMERICAN PURCHASING SERVICES, LLC",American Purchasing Services
+company,AT&T INC.,AT&T
+company,DAVITA INC.,DaVita
+company,DELL TECHNOLOGIES INC.,Dell Technologies
+company,FEDEX CORP,FedEx
+company,"FOUR POINTS TECHNOLOGY, L.L.C.",Four Points Technology
+company,"FRANCISCO PARTNERS MANAGEMENT, L.P.",Francisco Partners
+company,"FRESENIUS MEDICAL CARE LAKE CHARLES HOME, LLC",Fresenius Medical Care
+company,"GOVCIO, LLC",GovCIO
+company,"LEIDOS HOLDINGS, INC.",Leidos
+company,LOYAL SOURCE GOVERNMENT SERVICES LLC,Loyal Source
+company,MAXIMUS INC,Maximus
+company,MCKESSON CORPORATION,McKesson
+company,"MINBURN TECHNOLOGY GROUP, LLC",Minburn Technology Group
+company,SIEMENS AKTIENGESELLSCHAFT,Siemens
+company,SONOVA HOLDING AG,Sonova
+company,TRIWEST HEALTHCARE ALLIANCE CORP,TriWest
+company,"V3GATE, LLC",V3Gate
+company,"VETERANS EVALUATION SERVICES, INC",Veterans Evaluation
+company,"WHITING DIALYSIS SERVICES, LLC",Whiting Dialysis
+office,36A776,"Program Contracting, activations"
+office,36C10A,"Technology Acquisition Center, Austin"
+office,36C10B,"Technology Acquisition Center, NJ"
+office,36C10C,Acquisition Business Service
+office,36C10D,Veterans Benefits Administration
+office,36C10E,Benefits field offices
+office,36C10F,Construction and Facilities Management
+office,36C10G,"Strategic Acquisition Center, Fredericksburg"
+office,36C10M,Office of Inspector General
+office,36C10X,"Strategic Acquisition Center, Frederick"
+office,36C241,Network 1
+office,36C242,Network 2
+office,36C244,Network 4
+office,36C245,Network 5
+office,36C246,Network 6
+office,36C247,Network 7
+office,36C248,Network 8
+office,36C249,Network 9
+office,36C24C,Regional Procurement Office Central
+office,36C24E,Regional Procurement Office East
+office,36C24W,Regional Procurement Office West
+office,36C250,Network 10
+office,36C252,Network 12
+office,36C255,Network 15
+office,36C256,Network 16
+office,36C257,Network 17
+office,36C258,Network 22G
+office,36C259,Network 19
+office,36C260,Network 20
+office,36C261,Network 21
+office,36C262,Network 22
+office,36C263,Network 23
+office,36C770,Mail-order pharmacy
+office,36C776,Program Contracting
+office,36C786,National Cemeteries
+office,36C791,Commodities and Services Acquisition
+office,36E776,National Energy Business Center
+office,36H797,"National Acquisition Center, high tech"
+office,36L797,"National Acquisition Center, laundry and PACS"
+office,36S797,"National Acquisition Center, facilities"

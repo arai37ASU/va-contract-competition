@@ -8,3 +8,7 @@ __pycache__/
 
 # Rebuilt by the pipeline. The manifest in docs/ records exactly what was downloaded.
 data/
+
+# Built by tableau/build_workbook.py. Tableau's Free Edition does not allow sharing workbook files.
+*.twbx
+*.twbr
